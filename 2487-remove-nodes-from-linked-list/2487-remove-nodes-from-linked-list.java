@@ -10,7 +10,7 @@
  */
 class Solution {
     public ListNode removeNodes(ListNode head) {
-        Stack<ListNode> st= new Stack();
+        Stack<ListNode> st= new Stack<>();
         ListNode t=head.next;
         st.push(head);
         while(t!=null){
