@@ -14,9 +14,8 @@ class Solution {
         ListNode t=head.next;
         st.push(head);
         while(t!=null){
-            while(t.val>st.peek().val){
+            while(!st.isEmpty() && t.val>st.peek().val){
                 st.pop();
-                if(st.isEmpty()) break;
            }
            st.push(t);
            t=t.next;
